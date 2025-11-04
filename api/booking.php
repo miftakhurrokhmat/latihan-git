@@ -1,5 +1,5 @@
 <?php 
 
-echo "pesan";
+echo "booking";
 
 ?>

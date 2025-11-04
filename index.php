@@ -1,5 +1,5 @@
 <?php
 
-echo "Hello git new";
+echo "Hello git";
 
 ?>
